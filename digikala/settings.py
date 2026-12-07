@@ -27,6 +27,8 @@ SECRET_KEY = 'django-insecure-vq5(p-9z3*xop%bj7%i#cjekq!^j23wmfg%i*chid*u2zg!y(o
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = false
 #DEBUG = os.environ.git('DEBUG', 'False') == 'True'
+CSRF_TRUSTED_ORIGINS = ["digikalaa-1.onrender.com"]
+
 
 ALLOWED_HOSTS = ['digikalaa-1.onrender.com', 'mycustomdomain.ir']
 
